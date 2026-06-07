@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.smartkhaata.LogicTests" tests="31" skipped="0" failures="0" errors="0" timestamp="2026-06-07T18:11:50" hostname="WALEED-PC" time="0.549">
+  <properties/>
+  <testcase name="test already pending check - type mismatch" classname="com.smartkhaata.LogicTests" time="0.172"/>
+  <testcase name="test date formatting" classname="com.smartkhaata.LogicTests" time="0.002"/>
+  <testcase name="test valid address" classname="com.smartkhaata.LogicTests" time="0.005"/>
+  <testcase name="test format quantity - kg decimal" classname="com.smartkhaata.LogicTests" time="0.018"/>
+  <testcase name="test format quantity - pcs" classname="com.smartkhaata.LogicTests" time="0.002"/>
+  <testcase name="test phone normalization - leading zero vs +92" classname="com.smartkhaata.LogicTests" time="0.008"/>
+  <testcase name="test ID generation uniqueness" classname="com.smartkhaata.LogicTests" time="0.046"/>
+  <testcase name="test already pending check - product with casing difference" classname="com.smartkhaata.LogicTests" time="0.001"/>
+  <testcase name="test format quantity - zero values" classname="com.smartkhaata.LogicTests" time="0.001"/>
+  <testcase name="test invalid short address" classname="com.smartkhaata.LogicTests" time="0.001"/>
+  <testcase name="test already pending check - product" classname="com.smartkhaata.LogicTests" time="0.001"/>
+  <testcase name="test phone normalization - empty phone" classname="com.smartkhaata.LogicTests" time="0.001"/>
+  <testcase name="test valid name" classname="com.smartkhaata.LogicTests" time="0.001"/>
+  <testcase name="test phone validation with invalid characters" classname="com.smartkhaata.LogicTests" time="0.001"/>
+  <testcase name="test phone normalization - short number" classname="com.smartkhaata.LogicTests" time="0.003"/>
+  <testcase name="test duplicate product name check" classname="com.smartkhaata.LogicTests" time="0.068"/>
+  <testcase name="test currency formatting with zero and negative values" classname="com.smartkhaata.LogicTests" time="0.004"/>
+  <testcase name="test valid PK phone number" classname="com.smartkhaata.LogicTests" time="0.0"/>
+  <testcase name="test date formatting long style" classname="com.smartkhaata.LogicTests" time="0.0"/>
+  <testcase name="test already pending check - empty pending list" classname="com.smartkhaata.LogicTests" time="0.002"/>
+  <testcase name="test phone normalization - with spaces" classname="com.smartkhaata.LogicTests" time="0.001"/>
+  <testcase name="test format quantity - kg whole" classname="com.smartkhaata.LogicTests" time="0.001"/>
+  <testcase name="test duplicate phone but excluded by ID" classname="com.smartkhaata.LogicTests" time="0.011"/>
+  <testcase name="test duplicate phone in supplier list" classname="com.smartkhaata.LogicTests" time="0.003"/>
+  <testcase name="test currency formatting" classname="com.smartkhaata.LogicTests" time="0.001"/>
+  <testcase name="test already pending check - customer phone" classname="com.smartkhaata.LogicTests" time="0.122"/>
+  <testcase name="test phone validation with length boundaries" classname="com.smartkhaata.LogicTests" time="0.001"/>
+  <testcase name="test duplicate phone in customer list" classname="com.smartkhaata.LogicTests" time="0.017"/>
+  <testcase name="test invalid short name" classname="com.smartkhaata.LogicTests" time="0.004"/>
+  <testcase name="test invalid short phone number" classname="com.smartkhaata.LogicTests" time="0.002"/>
+  <testcase name="test product name duplicate but excluded by ID" classname="com.smartkhaata.LogicTests" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

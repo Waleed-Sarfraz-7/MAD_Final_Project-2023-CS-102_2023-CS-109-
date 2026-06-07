@@ -1,0 +1,278 @@
+[
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_bg_button_primary.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_item_cart_line.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/item_cart_line.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_activity_sign_in.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/activity_sign_in.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_dialog_add_supplier.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/dialog_add_supplier.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_bg_circle_primary.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/bg_circle_primary.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_dialog_borrow_items.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/dialog_borrow_items.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_item_sale.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/item_sale.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_item_worker.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/item_worker.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_dialog_add_worker.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/dialog_add_worker.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_search.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_dialog_add_sale.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/dialog_add_sale.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_bg_button_google.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/bg_button_google.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_sort.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_sort.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_activity_main.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_dashboard.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_nav_header.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_fragment_worker.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/fragment_worker.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_delete.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_fragment_product.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/fragment_product.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_lock.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_item_customer.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/item_customer.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_notification.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/anim_slide_up.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/anim/slide_up.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/anim_fade_out.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/anim/fade_out.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_fragment_transaction.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/fragment_transaction.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_item_transaction.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_fragment_report.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/fragment_report.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_edit.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_item_product.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_logout.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_payment.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_payment.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_fragment_approvals.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/fragment_approvals.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_fragment_sales.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/fragment_sales.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_logo_animated.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/logo_animated.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_bg_auth_gradient.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/bg_auth_gradient.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_item_ledger_entry.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/item_ledger_entry.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_dialog_new_sale.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/dialog_new_sale.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_person.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_item_supplier.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/item_supplier.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_dialog_add_transaction.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/dialog_add_transaction.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_transaction.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_transaction.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_fragment_customer.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/fragment_customer.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_item_approval.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/item_approval.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_bg_card_glass.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/bg_card_glass.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_activity_ledger.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/activity_ledger.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_activity_sign_up.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/activity_sign_up.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_supplier.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_supplier.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_dialog_ledger_entry.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/dialog_ledger_entry.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_activity_splash.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_inventory.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_inventory.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_add.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_dialog_add_product.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/dialog_add_product.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_fragment_supplier.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/fragment_supplier.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_dialog_add_customer.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/dialog_add_customer.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/anim_fade_in.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_person_auth.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_person_auth.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_dialog_pick_product.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/dialog_pick_product.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_fragment_home.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_google.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_google.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_settings.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_sale.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_sale.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_report.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_report.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/menu_nav_menu.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/menu/nav_menu.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_bg_input_field.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/bg_input_field.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_logo.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/layout_fragment_settings.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_launcher.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_bg_spinner.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/bg_spinner.xml"
+    },
+    {
+        "merged": "com.smartkhaata.app-release-65:/drawable_ic_email.xml.flat",
+        "source": "com.smartkhaata.app-main-66:/drawable/ic_email.xml"
+    }
+]

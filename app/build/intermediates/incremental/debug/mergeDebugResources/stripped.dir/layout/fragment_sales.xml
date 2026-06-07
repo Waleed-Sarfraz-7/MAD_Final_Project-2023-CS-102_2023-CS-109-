@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Summary banner -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_margin="12dp"
+            app:cardCornerRadius="12dp" app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/colorPrimary">
+            <TextView android:id="@+id/tv_total_revenue" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:padding="16dp"
+                android:text="Today&#39;s Sales: Rs. 0.00" android:textColor="#FFFFFF"
+                android:textSize="18sp" android:textStyle="bold" android:gravity="center"/>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Filter chips -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:paddingHorizontal="12dp"
+            android:paddingBottom="8dp" android:gravity="center_vertical">
+            <com.google.android.material.chip.Chip android:id="@+id/chip_today"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Today" android:layout_marginEnd="8dp"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                app:chipBackgroundColor="@color/colorPrimary" android:textColor="#FFFFFF"/>
+            <com.google.android.material.chip.Chip android:id="@+id/chip_all"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="All Sales"
+                style="@style/Widget.MaterialComponents.Chip.Choice"/>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_search"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginHorizontal="12dp" android:layout_marginBottom="12dp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            app:boxCornerRadiusTopStart="28dp" app:boxCornerRadiusTopEnd="28dp"
+            app:boxCornerRadiusBottomStart="28dp" app:boxCornerRadiusBottomEnd="28dp"
+            app:startIconDrawable="@drawable/ic_search"
+            app:boxStrokeColor="@color/colorPrimary">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_search" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Search by customer..."
+                android:imeOptions="actionSearch" android:inputType="text"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView android:id="@+id/tv_empty" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:gravity="center"
+            android:text="No sales recorded yet.
+Tap + to record a sale."
+            android:textColor="@color/colorTextSecondary" android:textSize="16sp"
+            android:visibility="gone"/>
+
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv_sales"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:clipToPadding="false" android:paddingBottom="80dp"
+            android:paddingHorizontal="12dp"/>
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_new_sale" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_gravity="bottom|end"
+        android:layout_margin="16dp" android:src="@drawable/ic_add"
+        android:contentDescription="Record Sale"
+        app:backgroundTint="@color/colorPrimary" app:tint="#FFFFFF"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

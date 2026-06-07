@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="20dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Entry Type" android:textColor="@color/colorTextSecondary"
+        android:textSize="13sp" android:layout_marginBottom="4dp"/>
+    <Spinner android:id="@+id/spinner_entry_type" android:layout_width="match_parent"
+        android:layout_height="48dp" android:background="@drawable/bg_spinner"
+        android:layout_marginBottom="16dp"/>
+
+    <com.google.android.material.textfield.TextInputLayout android:id="@+id/til_amount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+        android:hint="Amount *" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_amount"
+          android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:inputType="numberDecimal" android:imeOptions="actionNext"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="16dp"
+        android:hint="Note (items, description…)"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_note"
+          android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:inputType="textMultiLine" android:imeOptions="actionDone" android:lines="2"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+          android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Date" android:textColor="@color/colorTextSecondary" android:textSize="12sp"/>
+        <TextView android:id="@+id/tv_date" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Today"
+            android:textColor="@color/colorTextPrimary" android:textSize="14sp"
+            android:textStyle="bold"/>
+      </LinearLayout>
+      <Button android:id="@+id/btn_pick_date" android:layout_width="wrap_content"
+          android:layout_height="36dp" android:text="Change" android:textSize="12sp"
+          style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+    </LinearLayout>
+
+    <!-- Deadline section – only shown for borrow/purchase -->
+    <LinearLayout android:id="@+id/layout_deadline"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:visibility="gone">
+      <View android:layout_width="match_parent" android:layout_height="0.5dp"
+          android:background="@color/colorDivider" android:layout_marginBottom="12dp"/>
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+          android:text="&#128276; Set Payment Deadline (for reminder notification)"
+          android:textColor="@color/colorPrimary" android:textSize="13sp"
+          android:textStyle="bold" android:layout_marginBottom="8dp"/>
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:orientation="horizontal" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+          <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+              android:text="Deadline Date" android:textColor="@color/colorTextSecondary"
+              android:textSize="12sp"/>
+          <TextView android:id="@+id/tv_deadline" android:layout_width="wrap_content"
+              android:layout_height="wrap_content" android:text="Not set"
+              android:textColor="@color/colorTextSecondary" android:textSize="14sp"/>
+        </LinearLayout>
+        <Button android:id="@+id/btn_pick_deadline" android:layout_width="wrap_content"
+            android:layout_height="36dp" android:text="Set Date" android:textSize="12sp"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+      </LinearLayout>
+    </LinearLayout>
+
+  </LinearLayout>
+</ScrollView>

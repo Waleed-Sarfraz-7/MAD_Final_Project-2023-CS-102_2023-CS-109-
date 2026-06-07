@@ -1,0 +1,4 @@
+com.smartkhaata.test.app-androidTest-0 E:\Study\6th_Semester\MAD\New_Flow\SmartKhaata\app\build\generated\res\resValues\androidTest\debug
+com.smartkhaata.test.app-mergeDebugAndroidTestResources-1 E:\Study\6th_Semester\MAD\New_Flow\SmartKhaata\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.smartkhaata.test.app-mergeDebugAndroidTestResources-2 E:\Study\6th_Semester\MAD\New_Flow\SmartKhaata\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.smartkhaata.test.app-debugAndroidTest-3 E:\Study\6th_Semester\MAD\New_Flow\SmartKhaata\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

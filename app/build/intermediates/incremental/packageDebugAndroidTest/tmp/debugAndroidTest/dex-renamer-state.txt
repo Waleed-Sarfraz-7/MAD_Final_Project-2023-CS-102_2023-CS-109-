@@ -1,0 +1,4 @@
+#Sun Jun 07 15:32:17 PKT 2026
+base.0=E\:\\Study\\6th_Semester\\MAD\\New_Flow\\SmartKhaata\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

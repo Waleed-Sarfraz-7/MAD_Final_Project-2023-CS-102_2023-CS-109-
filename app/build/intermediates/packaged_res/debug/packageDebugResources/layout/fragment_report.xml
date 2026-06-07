@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="16dp">
+
+    <androidx.cardview.widget.CardView android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+        app:cardCornerRadius="12dp" app:cardElevation="4dp" app:cardBackgroundColor="@color/colorSurface">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="FINANCIAL SUMMARY" android:textColor="@color/colorTextSecondary"
+            android:textSize="12sp" android:letterSpacing="0.1" android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tv_total_receivable" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Total Receivable: Rs. 0.00"
+            android:textColor="@color/colorSuccess" android:textSize="15sp"
+            android:textStyle="bold" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tv_total_payable" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Total Payable: Rs. 0.00"
+            android:textColor="@color/colorError" android:textSize="15sp"
+            android:textStyle="bold" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tv_pending_total" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Pending: Rs. 0.00"
+            android:textColor="#E65100" android:textSize="14sp" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tv_paid_total" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Paid: Rs. 0.00"
+            android:textColor="@color/colorSuccess" android:textSize="14sp"/>
+      </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+        app:cardCornerRadius="12dp" app:cardElevation="4dp" app:cardBackgroundColor="@color/colorSurface">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="CUSTOMER BALANCES" android:textColor="@color/colorPrimary"
+            android:textSize="13sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <com.github.mikephil.charting.charts.BarChart android:id="@+id/chart_customers"
+            android:layout_width="match_parent" android:layout_height="200dp"/>
+        <TextView android:id="@+id/tv_no_customer_data" android:layout_width="match_parent"
+            android:layout_height="80dp" android:gravity="center"
+            android:text="No customer balance data yet."
+            android:textColor="@color/colorTextSecondary" android:visibility="gone"/>
+      </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+        app:cardCornerRadius="12dp" app:cardElevation="4dp" app:cardBackgroundColor="@color/colorSurface">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="SUPPLIER BALANCES" android:textColor="@color/colorError"
+            android:textSize="13sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <com.github.mikephil.charting.charts.BarChart android:id="@+id/chart_suppliers"
+            android:layout_width="match_parent" android:layout_height="200dp"/>
+        <TextView android:id="@+id/tv_no_supplier_data" android:layout_width="match_parent"
+            android:layout_height="80dp" android:gravity="center"
+            android:text="No supplier balance data yet."
+            android:textColor="@color/colorTextSecondary" android:visibility="gone"/>
+      </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+        app:cardCornerRadius="12dp" app:cardElevation="4dp" app:cardBackgroundColor="@color/colorSurface">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="REVENUE TREND (Last 7 Days)" android:textColor="#E65100"
+            android:textSize="13sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <com.github.mikephil.charting.charts.LineChart android:id="@+id/chart_revenue_trend"
+            android:layout_width="match_parent" android:layout_height="220dp"/>
+        <TextView android:id="@+id/tv_no_revenue_data" android:layout_width="match_parent"
+            android:layout_height="80dp" android:gravity="center"
+            android:text="No revenue data yet."
+            android:textColor="@color/colorTextSecondary" android:visibility="gone"/>
+      </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+        app:cardCornerRadius="12dp" app:cardElevation="4dp" app:cardBackgroundColor="@color/colorSurface">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="PAYMENT METHODS" android:textColor="#006064"
+            android:textSize="13sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <com.github.mikephil.charting.charts.PieChart android:id="@+id/chart_payment_methods"
+            android:layout_width="match_parent" android:layout_height="220dp"/>
+      </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+        app:cardCornerRadius="12dp" app:cardElevation="4dp" app:cardBackgroundColor="@color/colorSurface">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="TOP 5 SELLING PRODUCTS" android:textColor="#BF360C"
+            android:textSize="13sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <com.github.mikephil.charting.charts.HorizontalBarChart android:id="@+id/chart_top_products"
+            android:layout_width="match_parent" android:layout_height="220dp"/>
+        <TextView android:id="@+id/tv_no_top_products" android:layout_width="match_parent"
+            android:layout_height="80dp" android:gravity="center"
+            android:text="No sales data for products yet."
+            android:textColor="@color/colorTextSecondary" android:visibility="gone"/>
+      </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+        app:cardCornerRadius="12dp" app:cardElevation="4dp" app:cardBackgroundColor="@color/colorSurface">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="MONTHLY TRANSACTIONS (6 months)" android:textColor="#1565C0"
+            android:textSize="13sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <com.github.mikephil.charting.charts.LineChart android:id="@+id/chart_monthly"
+            android:layout_width="match_parent" android:layout_height="220dp"/>
+        <TextView android:id="@+id/tv_no_monthly_data" android:layout_width="match_parent"
+            android:layout_height="80dp" android:gravity="center"
+            android:text="No transaction data yet."
+            android:textColor="@color/colorTextSecondary" android:visibility="gone"/>
+      </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+  </LinearLayout>
+</ScrollView>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "340031056664",
+    "project_id": "smart-khaata",
+    "storage_bucket": "smart-khaata.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:340031056664:android:89d6870d0598c866fe8c6d",
+        "android_client_info": {
+          "package_name": "com.smartkhaata"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "340031056664-8gir8oqe2tvtjopeav1oggc34pq2ks9v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.smartkhaata",
+            "certificate_hash": "a3b5b345020e9e62e4d05a2449cbdd734a547722"
+          }
+        },
+        {
+          "client_id": "340031056664-f5uj4cim8b0d3g4ifjf8j44qht9cl7s0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_d-O-fIO9wfhuBC0Jz6ZbXWpEnme4NKk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "340031056664-f5uj4cim8b0d3g4ifjf8j44qht9cl7s0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

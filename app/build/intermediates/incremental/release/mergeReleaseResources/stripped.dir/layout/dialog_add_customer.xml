@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+
+  <LinearLayout
+      android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+      <ImageView
+          android:id="@+id/iv_customer_photo"
+          android:layout_width="80dp" android:layout_height="80dp"
+          android:src="@drawable/ic_person"
+          android:scaleType="centerCrop"
+          android:background="@color/colorBackground"/>
+
+      <Button
+          android:id="@+id/btn_pick_photo"
+          android:layout_width="wrap_content" android:layout_height="wrap_content"
+          android:text="Choose Photo"
+          style="@style/Widget.MaterialComponents.Button.TextButton"
+          android:layout_marginStart="12dp"/>
+    </LinearLayout>
+
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+        android:hint="Full Name *" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_name"
+          android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:inputType="textPersonName" android:imeOptions="actionNext"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+        android:hint="Phone Number *" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_phone"
+          android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:inputType="phone" android:imeOptions="actionNext"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+        android:hint="Address (optional)" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_address"
+          android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:inputType="textPostalAddress" android:imeOptions="actionNext"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:hint="Opening Balance (0 if new)"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_balance"
+          android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:inputType="numberDecimal" android:imeOptions="actionDone" android:text="0"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button android:id="@+id/btn_import_from_contacts"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="Import from Contacts"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        app:icon="@drawable/ic_person"/>
+  </LinearLayout>
+</ScrollView>

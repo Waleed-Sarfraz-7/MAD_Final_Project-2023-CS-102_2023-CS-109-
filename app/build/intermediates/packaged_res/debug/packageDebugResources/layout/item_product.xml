@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_product" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:layout_marginBottom="8dp"
+    app:cardCornerRadius="12dp" app:cardElevation="3dp"
+    app:strokeColor="@color/black"
+    app:cardBackgroundColor="@color/colorSurface" app:strokeWidth="1dp">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+    <FrameLayout
+        android:layout_width="56dp"
+        android:layout_height="56dp">
+      <androidx.cardview.widget.CardView
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          app:cardCornerRadius="10dp"
+          app:cardBackgroundColor="#E3F2FD"
+          app:cardElevation="0dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="📦"
+            android:textSize="22sp"/>
+      </androidx.cardview.widget.CardView>
+
+      <ImageView
+          android:id="@+id/iv_product_photo"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:scaleType="centerCrop"
+          android:contentDescription="Product photo"/>
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp">
+      <TextView
+          android:id="@+id/tv_product_name"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="@color/colorTextPrimary"
+          android:textSize="15sp"
+          android:textStyle="bold"/>
+      <TextView
+          android:id="@+id/tv_product_price"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="#1565C0"
+          android:textSize="13sp"
+          android:textStyle="bold"
+          android:layout_marginTop="2dp"/>
+      <TextView
+          android:id="@+id/tv_product_stock"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="@color/colorTextSecondary"
+          android:textSize="13sp"
+          android:layout_marginTop="2dp"/>
+      <TextView
+          android:id="@+id/tv_stock_status"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="12sp"
+          android:textColor="@color/colorSuccess"
+          android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+      <ImageButton
+          android:id="@+id/btn_restock"
+          android:layout_width="36dp"
+          android:layout_height="36dp"
+          android:src="@drawable/ic_add"
+          android:background="?attr/selectableItemBackgroundBorderless"
+          android:contentDescription="Restock"
+          app:tint="@color/colorPrimary"/>
+      <ImageButton
+          android:id="@+id/btn_edit"
+          android:layout_width="36dp"
+          android:layout_height="36dp"
+          android:src="@drawable/ic_edit"
+          android:background="?attr/selectableItemBackgroundBorderless"
+          android:contentDescription="Edit"
+          app:tint="@color/colorPrimary"/>
+      <ImageButton
+          android:id="@+id/btn_delete"
+          android:layout_width="36dp"
+          android:layout_height="36dp"
+          android:src="@drawable/ic_delete"
+          android:background="?attr/selectableItemBackgroundBorderless"
+          android:contentDescription="Delete"
+          app:tint="@color/colorError"/>
+    </LinearLayout>
+  </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

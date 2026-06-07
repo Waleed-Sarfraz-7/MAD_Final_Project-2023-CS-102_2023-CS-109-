@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical">
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_search"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            app:boxCornerRadiusTopStart="28dp" app:boxCornerRadiusTopEnd="28dp"
+            app:boxCornerRadiusBottomStart="28dp" app:boxCornerRadiusBottomEnd="28dp"
+            app:startIconDrawable="@drawable/ic_search"
+            app:boxStrokeColor="#E65100">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_search" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Search transactions..."
+                android:imeOptions="actionSearch" android:inputType="text"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:scrollbars="none" android:paddingHorizontal="8dp" android:paddingVertical="8dp">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <com.google.android.material.chip.Chip android:id="@+id/chip_all"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="All" android:layout_marginEnd="4dp"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    app:chipBackgroundColor="@color/colorPrimary" android:textColor="#FFFFFF"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chip_customer"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Customer" android:layout_marginEnd="4dp"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chip_supplier"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Supplier" android:layout_marginEnd="4dp"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chip_pending"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Pending" android:layout_marginEnd="4dp"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chip_paid"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Paid" style="@style/Widget.MaterialComponents.Chip.Choice"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+        <TextView android:id="@+id/tv_empty" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:gravity="center"
+            android:text="No transactions yet.
+Tap + to record one."
+            android:textColor="@color/colorTextSecondary" android:textSize="16sp"
+            android:visibility="gone"/>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv_transactions"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:clipToPadding="false" android:paddingBottom="80dp"
+            android:paddingHorizontal="12dp"/>
+    </LinearLayout>
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_add_transaction" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_gravity="bottom|end"
+        android:layout_margin="16dp" android:src="@drawable/ic_add"
+        android:contentDescription="Add Transaction"
+        app:backgroundTint="#E65100" app:tint="#FFFFFF"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

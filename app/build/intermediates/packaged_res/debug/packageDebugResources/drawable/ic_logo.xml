@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft glow / background circle -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M54,54m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"/>
+
+    <!-- Book Group -->
+    <group
+        android:name="book_group"
+        android:pivotX="54"
+        android:pivotY="54">
+
+        <!-- Bookmark -->
+        <group
+            android:name="bookmark_group"
+            android:pivotX="54"
+            android:pivotY="70">
+            <path
+                android:fillColor="#FFA000"
+                android:pathData="M51,70 v16 l3,-3 l3,3 v-16 Z"/>
+        </group>
+
+        <!-- Book Pages -->
+        <path
+            android:fillColor="#FFF9C4"
+            android:pathData="M38,32 h38 v38 h-38 Z"/>
+        <path
+            android:fillColor="#F0F4C3"
+            android:pathData="M76,32 h2 v38 h-2 Z"/>
+
+        <!-- Main Cover -->
+        <path
+            android:fillColor="#4CAF50"
+            android:pathData="M34,28 h38 c3,0 5,2 5,5 v34 c0,3 -2,5 -5,5 h-38 c-1,0 -2,-1 -2,-2 v-40 c0,-1 1,-2 2,-2 Z"/>
+
+        <!-- Spine -->
+        <path
+            android:fillColor="#1B5E20"
+            android:pathData="M32,28 h4 v44 h-4 c-1,0 -2,-1 -2,-2 v-40 c0,-1 1,-2 2,-2 Z"/>
+
+        <!-- Gold Coin on Cover -->
+        <path
+            android:fillColor="#FFA000"
+            android:pathData="M54,40 m-6,0 a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"/>
+        <path
+            android:fillColor="#FFD54F"
+            android:pathData="M54,40 m-3,0 a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+
+        <!-- Face Components -->
+        <!-- Eyes -->
+        <group
+            android:name="eyes_group"
+            android:pivotX="54"
+            android:pivotY="56">
+            <!-- Left Eye -->
+            <path
+                android:fillColor="#1B5E20"
+                android:pathData="M44,56 m-3,0 a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M43,55 m-1,0 a1,1 0,1 1,2 0a1,1 0,1 1,-2 0"/>
+
+            <!-- Right Eye -->
+            <path
+                android:fillColor="#1B5E20"
+                android:pathData="M64,56 m-3,0 a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M63,55 m-1,0 a1,1 0,1 1,2 0a1,1 0,1 1,-2 0"/>
+        </group>
+
+        <!-- Blush Cheeks -->
+        <path
+            android:fillColor="#FF8A80"
+            android:pathData="M39,59 m-2,0 a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+        <path
+            android:fillColor="#FF8A80"
+            android:pathData="M69,59 m-2,0 a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+
+        <!-- Happy Smile -->
+        <path
+            android:strokeColor="#1B5E20"
+            android:strokeWidth="1.2"
+            android:strokeLineCap="round"
+            android:pathData="M52,60 q2,2 4,0"/>
+
+    </group>
+
+    <!-- Star 1 -->
+    <group
+        android:name="star1_group"
+        android:pivotX="24"
+        android:pivotY="28">
+        <path
+            android:fillColor="#FFA000"
+            android:pathData="M24,24 L25,27 L28,28 L25,29 L24,32 L23,29 L20,28 L23,27 Z"/>
+    </group>
+
+    <!-- Star 2 -->
+    <group
+        android:name="star2_group"
+        android:pivotX="84"
+        android:pivotY="42">
+        <path
+            android:fillColor="#FFA000"
+            android:pathData="M84,38 L85,41 L88,42 L85,43 L84,46 L83,43 L80,42 L83,41 Z"/>
+    </group>
+
+</vector>

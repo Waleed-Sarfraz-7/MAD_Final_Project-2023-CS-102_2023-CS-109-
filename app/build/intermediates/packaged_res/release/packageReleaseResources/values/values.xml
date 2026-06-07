@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="colorAccent">#FFA000</color>
+    <color name="colorBackground">#F5F5F5</color>
+    <color name="colorCustomerBg">#E8F5E9</color>
+    <color name="colorDivider">#E0E0E0</color>
+    <color name="colorError">#D32F2F</color>
+    <color name="colorPrimary">#1B5E20</color>
+    <color name="colorPrimaryDark">#145214</color>
+    <color name="colorPrimaryLight">#4CAF50</color>
+    <color name="colorProductBg">#E3F2FD</color>
+    <color name="colorReportBg">#EDE7F6</color>
+    <color name="colorSettingsBg">#E0F7FA</color>
+    <color name="colorSuccess">#2E7D32</color>
+    <color name="colorSupplierBg">#FFEBEE</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorTransactionBg">#FFF8E1</color>
+    <color name="colorWarning">#F57C00</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <string name="app_name">SmartKhaata</string>
+    <string name="default_web_client_id" translatable="false">340031056664-f5uj4cim8b0d3g4ifjf8j44qht9cl7s0.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">340031056664</string>
+    <string name="google_api_key" translatable="false">AIzaSyA_d-O-fIO9wfhuBC0Jz6ZbXWpEnme4NKk</string>
+    <string name="google_app_id" translatable="false">1:340031056664:android:89d6870d0598c866fe8c6d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyA_d-O-fIO9wfhuBC0Jz6ZbXWpEnme4NKk</string>
+    <string name="google_storage_bucket" translatable="false">smart-khaata.firebasestorage.app</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="project_id" translatable="false">smart-khaata</string>
+    <string name="tagline">Digital Udhar &amp; Inventory Manager</string>
+    <style name="CustomDialogTheme" parent="Theme.MaterialComponents.Light.Dialog">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorAccent">@color/colorPrimary</item>
+        <item name="android:windowMinWidthMajor">85%</item>
+        <item name="android:windowMinWidthMinor">85%</item>
+    </style>
+    <style name="Theme.SmartKhaata" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+    </style>
+    <style name="Theme.SmartKhaata.Splash" parent="Theme.SmartKhaata">
+        <item name="android:windowBackground">@color/colorPrimary</item>
+    </style>
+</resources>

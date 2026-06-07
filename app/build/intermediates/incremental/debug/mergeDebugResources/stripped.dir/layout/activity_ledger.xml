@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/colorBackground">
+
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:background="@color/colorPrimary"
+        app:titleTextColor="#FFFFFF" app:navigationIconTint="#FFFFFF"/>
+
+    <!-- Account header card -->
+    <androidx.cardview.widget.CardView android:id="@+id/card_balance"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        app:cardCornerRadius="16dp" app:cardElevation="6dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/iv_customer_photo"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_marginEnd="12dp"
+                    android:src="@drawable/ic_person"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone" />
+
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:id="@+id/tv_name" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="20sp"
+                        android:textStyle="bold" android:textColor="@color/colorTextPrimary"/>
+                    <TextView android:id="@+id/tv_phone" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="13sp"
+                        android:textColor="@color/colorTextSecondary" android:layout_marginTop="2dp"/>
+                    <TextView android:id="@+id/tv_address" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="13sp"
+                        android:textColor="@color/colorTextSecondary" android:layout_marginTop="2dp"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="end">
+                    <TextView android:id="@+id/tv_balance_label" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="Outstanding Balance"
+                        android:textSize="11sp" android:textColor="@color/colorTextSecondary"
+                        android:gravity="end"/>
+                    <TextView android:id="@+id/tv_balance" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="Rs. 0.00"
+                        android:textSize="22sp" android:textStyle="bold"
+                        android:textColor="@color/colorError" android:gravity="end"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Column headers -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:paddingHorizontal="16dp"
+        android:paddingVertical="6dp" android:background="@color/colorDivider">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="2" android:text="Date / Note"
+            android:textSize="11sp" android:textColor="@color/colorTextSecondary"
+            android:textAllCaps="true"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Debit"
+            android:textSize="11sp" android:textColor="@color/colorError"
+            android:textAllCaps="true" android:gravity="end"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Credit"
+            android:textSize="11sp" android:textColor="@color/colorSuccess"
+            android:textAllCaps="true" android:gravity="end"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Balance"
+            android:textSize="11sp" android:textColor="@color/colorTextSecondary"
+            android:textAllCaps="true" android:gravity="end"/>
+        <View android:layout_width="36dp" android:layout_height="1dp"/>
+    </LinearLayout>
+
+    <TextView android:id="@+id/tv_empty_ledger" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"
+        android:gravity="center"
+        android:text="No entries yet.
+Tap + to add a borrow or payment entry."
+        android:textColor="@color/colorTextSecondary" android:textSize="15sp"
+        android:visibility="gone"/>
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv_entries"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:clipToPadding="false"
+        android:paddingBottom="100dp" android:paddingHorizontal="8dp"/>
+
+    <!-- Two FABs: debit (red) and credit (green) -->
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/fab_debit"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="16dp" android:layout_marginBottom="80dp"
+            android:src="@drawable/ic_add"
+            android:contentDescription="Add borrow / credit entry"
+            app:backgroundTint="@color/colorError" app:tint="#FFFFFF"
+            app:fabSize="normal"/>
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/fab_credit"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="16dp" android:layout_marginBottom="16dp"
+            android:src="@drawable/ic_payment"
+            android:contentDescription="Add payment entry"
+            app:backgroundTint="@color/colorSuccess" app:tint="#FFFFFF"
+            app:fabSize="normal"/>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+</LinearLayout>
